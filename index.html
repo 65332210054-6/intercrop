@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title data-i18n="title">Inter Crop Group - ผู้ให้บริการโซลูชันด้านการเกษตร</title>
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Prompt:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <!-- FontAwesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="logo">
+            <span class="logo-text">INTER CROP <span class="logo-accent">GROUP</span></span>
+        </div>
+        <div class="nav-links">
+            <a href="#about" data-i18n="nav_about">เกี่ยวกับเรา</a>
+            <a href="#vision" data-i18n="nav_vision">วิสัยทัศน์</a>
+            <a href="#products" data-i18n="nav_products">สินค้าและบริการ</a>
+            <a href="#culture" data-i18n="nav_culture">วัฒนธรรมองค์กร</a>
+        </div>
+        <div class="lang-switch">
+            <button id="lang-th" class="lang-btn active">TH</button>
+            <button id="lang-en" class="lang-btn">EN</button>
+        </div>
+        <button class="mobile-menu-btn"><i class="fas fa-bars"></i></button>
+    </nav>
+
+    <header class="hero">
+        <div class="hero-content">
+            <h1 class="fade-in-up"><span data-i18n="hero_title1">เสริมสร้างพลัง</span> <span class="text-green" data-i18n="hero_title2">เกษตรกรรมไทย</span></h1>
+            <p class="fade-in-up delay-1" data-i18n="hero_subtitle">ผู้นำด้าน Crop Solution Provider แบบครบวงจรสำหรับเกษตรกรไทยและอาเซียน</p>
+            <a href="#products" class="btn btn-primary fade-in-up delay-2" data-i18n="hero_cta">ค้นพบโซลูชันของเรา</a>
+        </div>
+    </header>
+
+    <section id="about" class="section bg-light">
+        <div class="container row">
+            <div class="col-6 slide-in-left">
+                <div class="image-placeholder green-gradient">
+                    <i class="fas fa-leaf fa-5x text-white"></i>
+                </div>
+            </div>
+            <div class="col-6 slide-in-right">
+                <h2 class="section-title" data-i18n="about_title">กว่า 35 ปีแห่งความเชี่ยวชาญ</h2>
+                <p data-i18n="about_p1">ก่อตั้งเมื่อปี พ.ศ. 2531 บริษัท อินเตอร์ คร็อพ กรุ๊ป ดำเนินธุรกิจมากว่า 35 ปี ในฐานะผู้นำด้าน "Crop Solution Provider" มุ่งเน้นการผลิต จำหน่าย และทำตลาดผลิตภัณฑ์การเกษตรแบบครบวงจร</p>
+                <div class="stats-grid">
+                    <div class="stat-card">
+                        <i class="fas fa-building stat-icon"></i>
+                        <h3 data-i18n="about_hq_title">สำนักงานใหญ่</h3>
+                        <p data-i18n="about_hq_desc">อาคาร ไอซีจี ถนนพระรามที่ 6 กรุงเทพฯ</p>
+                    </div>
+                    <div class="stat-card">
+                        <i class="fas fa-industry stat-icon"></i>
+                        <h3 data-i18n="about_factory_title">5 โรงงานผลิต</h3>
+                        <p data-i18n="about_factory_desc">รวมศูนย์วิจัย และฐานการผลิตที่บางปู (แอกฟอรีแพค)</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="vision" class="section">
+        <div class="container text-center">
+            <h2 class="section-title center" data-i18n="vision_title">จุดแข็งและวิสัยทัศน์</h2>
+            <div class="grid-3">
+                <div class="card hover-lift">
+                    <div class="card-icon"><i class="fas fa-globe-asia"></i></div>
+                    <h3 data-i18n="vision_card1_title">ก้าวสู่ระดับสากล</h3>
+                    <p data-i18n="vision_card1_desc">มุ่งมั่นที่จะจัดหาผลิตภัณฑ์เคมีเกษตรคุณภาพสูงให้กับเกษตรกรไทย และขยายตลาดไปยังกลุ่มประเทศอาเซียน</p>
+                </div>
+                <div class="card hover-lift">
+                    <div class="card-icon"><i class="fas fa-flask"></i></div>
+                    <h3 data-i18n="vision_card2_title">การวิจัยและพัฒนา</h3>
+                    <p data-i18n="vision_card2_desc">ให้ความสำคัญกับการวิจัยและพัฒนาสูตรผลิตภัณฑ์ (Formulation) เพื่อให้เหมาะสมกับสภาพพื้นที่และชนิดพืชในประเทศไทย</p>
+                </div>
+                <div class="card hover-lift">
+                    <div class="card-icon"><i class="fas fa-certificate"></i></div>
+                    <h3 data-i18n="vision_card3_title">มาตรฐานคุณภาพ</h3>
+                    <p data-i18n="vision_card3_desc">ได้รับรอง ISO 9001 และล่าสุดใบรับรอง Q-Factory จากกรมวิชาการเกษตร (ปี 2568) การันตีมาตรฐานและความรับผิดชอบ</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="products" class="section bg-light">
+        <div class="container text-center">
+            <h2 class="section-title center" data-i18n="products_title">สินค้าและบริการ</h2>
+            <p class="section-subtitle" data-i18n="products_subtitle">เราไม่ได้ขายแค่ "ตัวยา" แต่ขาย "แนวทางการแก้ปัญหา" ให้เกษตรกร</p>
+            <div class="grid-4 mt-4">
+                <div class="product-item hover-scale">
+                    <div class="product-icon"><i class="fas fa-seedling"></i></div>
+                    <h3 data-i18n="prod_herb">สารกำจัดวัชพืช</h3>
+                </div>
+                <div class="product-item hover-scale">
+                    <div class="product-icon"><i class="fas fa-bug"></i></div>
+                    <h3 data-i18n="prod_insect">สารกำจัดแมลง</h3>
+                </div>
+                <div class="product-item hover-scale">
+                    <div class="product-icon"><i class="fas fa-virus"></i></div>
+                    <h3 data-i18n="prod_fung">สารกำจัดโรคพืช</h3>
+                </div>
+                <div class="product-item hover-scale">
+                    <div class="product-icon"><i class="fas fa-apple-alt"></i></div>
+                    <h3 data-i18n="prod_nutri">ปุ๋ยและธาตุอาหารเสริม</h3>
+                </div>
+            </div>
+            
+            <div class="knowledge-banner mt-5 fade-in-up">
+                <div class="kb-content">
+                    <h3 data-i18n="know_title">การถ่ายทอดความรู้</h3>
+                    <p data-i18n="know_desc">เรามุ่งเน้นส่งต่อความรู้เทคนิคการจัดการพืชให้กับเกษตรกร เพื่อให้ใช้ทรัพยากรได้อย่างคุ้มค่า ยั่งยืน และเพื่มผลผลิตอย่างมีประสิทธิภาพ</p>
+                </div>
+                <div class="kb-icon">
+                    <i class="fas fa-chalkboard-user"></i>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="culture" class="section">
+        <div class="container row reverse">
+            <div class="col-6 slide-in-left">
+                <h2 class="section-title" data-i18n="culture_title">วัฒนธรรมองค์กรและสวัสดิการ</h2>
+                <div class="culture-list">
+                    <div class="list-item">
+                        <i class="fas fa-check-circle text-green"></i>
+                        <div>
+                            <strong data-i18n="cul_val_title">ค่านิยมหลัก:</strong>
+                            <p data-i18n="cul_val_desc">ให้ความสำคัญกับนวัตกรรม คุณภาพ และการบริการที่ยอดเยี่ยม</p>
+                        </div>
+                    </div>
+                    <div class="list-item">
+                        <i class="fas fa-star text-green"></i>
+                        <div>
+                            <strong data-i18n="cul_ben_title">สวัสดิการพนักงาน:</strong>
+                            <p data-i18n="cul_ben_desc">ประกันกลุ่ม กองทุนสำรองเลี้ยงชีพ ตรวจสุขภาพประจำปี เงินช่วยเหลือต่างๆ</p>
+                        </div>
+                    </div>
+                    <div class="list-item">
+                        <i class="fas fa-bus text-green"></i>
+                        <div>
+                            <strong data-i18n="cul_fac_title">สวัสดิการโรงงาน:</strong>
+                            <p data-i18n="cul_fac_desc">มีรถรับ-ส่ง และอาหารกลางวันสำหรับพนักงาน</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="col-6 slide-in-right text-center">
+                 <div class="image-placeholder gradient-bg">
+                    <i class="fas fa-users fa-5x text-white"></i>
+                 </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container text-center">
+            <h2 class="footer-logo">INTER CROP <span class="text-green">GROUP</span></h2>
+            <p data-i18n="footer_desc">ผู้นำโซลูชันด้านการเกษตรในไทยและอาเซียน</p>
+            <div class="social-links mt-3">
+                <a href="#"><i class="fab fa-facebook"></i></a>
+                <a href="#"><i class="fab fa-line"></i></a>
+                <a href="#"><i class="fas fa-globe"></i></a>
+            </div>
+            <p class="copyright mt-4">&copy; 2026 Inter Crop Group. <span data-i18n="footer_rights">สงวนลิขสิทธิ์</span></p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
