@@ -6,6 +6,19 @@ const translations = {
         nav_products: "สินค้าและบริการ",
         nav_culture: "วัฒนธรรมองค์กร",
         
+        timeline_title: "ความก้าวหน้าของเรา (Milestones)",
+        tl_1988_title: "จุดเริ่มต้น",
+        tl_1988_desc: "ก่อตั้งบริษัท อินเตอร์ คร็อพ กรุ๊ป เพื่อพลิกโฉมวงการเกษตรไทย",
+        tl_1994_title: "การขยายฐานการผลิต",
+        tl_1994_desc: "ก่อตั้งบริษัท แอกฟอรีแพค อินดัสตรี้ เพื่อเพิ่มกำลังการผลิตขนาดใหญ่",
+        tl_modern_title: "ยุคแห่งนวัตกรรม",
+        tl_modern_desc: "ขยายตลาดสู่ภูมิภาคอาเซียนและได้รับมาตรฐาน ISO และ Q-Factory",
+        
+        asean_title: "ความเชี่ยวชาญระดับภูมิภาค",
+        asean_subtitle: "มุ่งมั่นขยายตลาดและส่งต่อโซลูชันสู่ประเทศเพื่อนบ้านในกลุ่มอาเซียน",
+        
+        contact_title: "ติดต่อเรา",
+        
         hero_title1: "เสริมสร้างพลัง",
         hero_title2: "เกษตรกรรมไทย",
         hero_subtitle: "ผู้นำด้าน Crop Solution Provider แบบครบวงจรสำหรับเกษตรกรไทยและอาเซียน",
@@ -54,6 +67,19 @@ const translations = {
         nav_vision: "Vision",
         nav_products: "Products",
         nav_culture: "Culture",
+        
+        timeline_title: "Our Milestones",
+        tl_1988_title: "The Beginning",
+        tl_1988_desc: "Inter Crop Group was founded to transform the Thai agricultural landscape.",
+        tl_1994_title: "Expansion",
+        tl_1994_desc: "Agforepac Industry founded to significantly boost production capacity.",
+        tl_modern_title: "Era of Innovation",
+        tl_modern_desc: "Expanding to ASEAN markets; ISO certified and Q-Factory achievement.",
+        
+        asean_title: "Regional Expertise",
+        asean_subtitle: "Dedicated to expanding and sharing solutions with our ASEAN neighbors.",
+        
+        contact_title: "Contact Us",
         
         hero_title1: "Empowering",
         hero_title2: "Agriculture",
