@@ -17,6 +17,7 @@ const translations = {
         about_hq_desc: "อาคาร ไอซีจี ถนนพระรามที่ 6 กรุงเทพฯ",
         about_factory_title: "5 โรงงานผลิต",
         about_factory_desc: "รวมศูนย์วิจัย และฐานการผลิตที่บางปู (แอกฟอรีแพค)",
+        slogan: "มุ่งมั่น และพัฒนาผลิตภัณฑ์ที่ดี มีคุณภาพอยู่เคียงข้างเกษตรกรไทยเป็นระยะเวลากว่า 35 ปี",
         
         vision_title: "จุดแข็งและวิสัยทัศน์",
         vision_card1_title: "ก้าวสู่ระดับสากล",
@@ -24,7 +25,7 @@ const translations = {
         vision_card2_title: "การวิจัยและพัฒนา",
         vision_card2_desc: "ให้ความสำคัญกับการวิจัยและพัฒนาสูตรผลิตภัณฑ์ (Formulation) เพื่อให้เหมาะสมกับสภาพพื้นที่และชนิดพืชในประเทศไทย",
         vision_card3_title: "มาตรฐานคุณภาพ",
-        vision_card3_desc: "ได้รับรอง ISO 9001 และล่าสุดใบรับรอง Q-Factory จากกรมวิชาการเกษตร (ปี 2568) การันตีมาตรฐานและความรับผิดชอบ",
+        vision_card3_desc: "นโยบายผลิตสินค้าคุณภาพสูงด้วยเทคโนโลยีทันสมัย ผ่านกระบวนการควบคุมคุณภาพอย่างเข้มงวด ได้รับรอง ISO 9001:2015 และ ISO 14001:2015",
         
         products_title: "สินค้าและบริการ",
         products_subtitle: "เราไม่ได้ขายแค่ 'ตัวยา' แต่ขาย 'แนวทางการแก้ปัญหา' ให้เกษตรกร",
@@ -65,6 +66,7 @@ const translations = {
         about_hq_desc: "ICG Building, Rama 6 Rd, Bangkok",
         about_factory_title: "5 Factories",
         about_factory_desc: "Including Bang Pu base under Agforepac Industry",
+        slogan: "Commitment to developing quality products alongside Thai farmers for over 35 years.",
         
         vision_title: "Vision & Strengths",
         vision_card1_title: "Global Reach",
@@ -72,7 +74,7 @@ const translations = {
         vision_card2_title: "Research & Development",
         vision_card2_desc: "Emphasizing R&D of formulations highly suitable for specific geographical conditions and crop types in Thailand.",
         vision_card3_title: "Quality Standards",
-        vision_card3_desc: "ISO 9001 certified. Recently awarded the prestigious Q-Factory certificate from the Department of Agriculture in 2025.",
+        vision_card3_desc: "Policy of producing high-quality goods with modern technology and strict quality control, certified by ISO 9001:2015 and ISO 14001:2015.",
         
         products_title: "Products & Services",
         products_subtitle: "We don't just sell 'chemicals', we provide 'solutions' to farmers.",
